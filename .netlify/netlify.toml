@@ -1,0 +1,30 @@
+plugins = []
+functionsDirectory = "/data/data/com.termux/files/home/crypto-portfolio/netlify/functions"
+functionsDirectoryOrigin = "config-v1"
+headers = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "/data/data/com.termux/files/home/crypto-portfolio/y"
+publishOrigin = "config"
+commandOrigin = "config"
+command = "y"
+functions = "/data/data/com.termux/files/home/crypto-portfolio/netlify/functions"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
